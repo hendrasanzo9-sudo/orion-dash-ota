@@ -1,8 +1,8 @@
 {
-  "version": "1.1",
-  "versionCode": 2,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.1/OrionDash-ota-v1.apk",
-  "sha256": "fc4f8c125e699aec41b4e2dc5314344dbb06269b086c507d5df2c3208d8e2a3e",
-  "size": 47897858,
-  "notes": "Rilis OTA pertama Orion Dash 1.1, termasuk perbaikan kunci video."
+  "version": "1.2",
+  "versionCode": 3,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.2/OrionDash-ota-v1.2.apk",
+  "sha256": "d37a5778edd2e6c07c88f245f1a0949aab09ee8f76b67aadbcfeac7ecec22b6e",
+  "size": 47643629,
+  "notes": "Orion Dash 1.2: share video YouTube dari HP utama lewat Orion Companion, Mi A1 langsung memutar. TAP tunggal tidak langsung keluar dari YouTube."
 }
