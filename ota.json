@@ -4,5 +4,5 @@
   "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.7/OrionDash-ota-v1.7.apk",
   "sha256": "4e41d425c1cbc6c25787e4a5d776e00fd151f9ba93ca1ea30a151a7874061aca",
   "size": 53530539,
-  "notes": "Orion Dash 1.7: tiga tema Gauges baru Karbon, Sport Merah, Gold Luxury."
+  "notes": "Orion Dash 1.7 (versionCode 8): tiga tema Gauges baru (Karbon Biru-Merah, Sport Merah, Gold Luxury) dipilih dari Setting item 21 TEMA GAUGES; tema Futuristic Biru tetap ada dan menjadi bawaan. Pilihan tema tersimpan di prefs gauge_theme dan tidak reset saat update. Ikon oli dihapus permanen di semua tema, jam besar di atas ORION DASH serta layar tengah VIDEO/DATA tidak diubah. Speed/RPM digital penuh, trip/ODO, battery, fuel --, coolant 99C=4/8, CEL, sein/high-beam hanya saat sinyal, VVA >=6000, OBD, banner notifikasi isi pesan 8 detik, maintenance, Media/share/ELM/ODO tidak diubah. Tanda tangan tetap kunci proyek sama dengan 1.1-1.6."
 }
