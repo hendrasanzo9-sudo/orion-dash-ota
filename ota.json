@@ -1,8 +1,8 @@
 {
-  "version": "1.8",
-  "versionCode": 9,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.8/OrionDash-ota-v1.8.apk",
-  "sha256": "5ddb0f0aae98613f2aac42ac65267ec9544c3567429e4e4198963e5fc1c53f67",
-  "size": 54454387,
-  "notes": "Orion Dash 1.8 (versionCode 9): desain 3 tema Gauges (Karbon Biru-Merah, Sport Merah, Gold Luxury) disesuaikan dengan gambar patokan: dua lingkaran besar kiri/kanan dengan bezel dan ring neon/emas, panel tengah angular, panel info trip/battery/odo, panel fuel/coolant bawah, jarum analog emas pada Gold Luxury. Tema Futuristic Biru tetap bawaan dan tidak diubah. Tanpa ikon oli, tanpa N/gigi/teks SPORT/NMAX/netral, tanpa YAMAHA/AURELION; jam besar di atas ORION DASH serta posisi OBD/GPS tidak berubah; layar tengah VIDEO/DATA dan DOUBLE ganti tetap; pilihan tema dari Setting item 21 TEMA GAUGES tersimpan di prefs gauge_theme. Speed/RPM digital penuh, trip/ODO, battery, fuel --, coolant 99C=4/8, CEL, sein/high-beam hanya saat sinyal, VVA >=6000, OBD, banner notifikasi 8 detik, maintenance, Media/share/ELM/ODO tidak diubah. Tanda tangan tetap kunci proyek sama dengan 1.7."
+  "version": "1.9",
+  "versionCode": 10,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.9/OrionDash-ota-v1.9.apk",
+  "sha256": "4deb68a3b917467d4925a5c3d64a65e05ff9366619648af96532c22fa819026e",
+  "size": 55210471,
+  "notes": "Orion Dash 1.9 (versionCode 10): tiga tema Gauges (Karbon Biru-Merah, Sport Merah, Gold Luxury) memakai bitmap latar patokan 1920x1080 penuh (gauges_frame_karbon/sport/gold.png) yang dibersihkan dari angka/ikon statis, dengan lubang alpha tengah untuk video/DATA. Angka speed/RPM, trip/ODO/battery, fuel, coolant, CEL, sein/high-beam, VVA, OBD/GPS/clock/ORION DASH digambar dinamis di atas bitmap; ikon oli dihapus permanen. Futuristic Biru tetap bawaan dan jalur renderer lamanya tidak berubah. Gagal muat bitmap menampilkan pesan jujur tanpa fallback gambar kode. Setting item 21 TEMA GAUGES tersimpan; tanda tangan tetap kunci proyek sama dengan 1.8."
 }
