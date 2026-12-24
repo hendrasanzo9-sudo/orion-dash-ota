@@ -1,8 +1,8 @@
 {
-  "version": "1.5",
-  "versionCode": 6,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.5/OrionDash-ota-v1.5.apk",
-  "sha256": "0f4b329b2b59b71cd3ad825af4df9e6526bd355f8af74f2835e17be246a7e7c3",
-  "size": 47932303,
-  "notes": "Orion Dash 1.5 (versionCode 6): share link/teks GoTube (s.gotube.pro, www.gotube.pro, gotube://gotube.com) dan YouTube dari Companion dikenali OD1|YT dan dibuka di GoTube; link/teks Google Maps tetap OD1|DEST ke Maps; link tidak dikenal ditolak jujur (tidak ditebak jadi Maps); Companion 1.3 versionCode 4; ELM/Media HOLD/coolant/jam/OBD/ODO/trip/tema tidak diubah; tanda tangan tetap kunci proyek sama dengan 1.1/1.3/1.4."
+  "version": "1.6",
+  "versionCode": 7,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.6/OrionDash-ota-v1.6.apk",
+  "sha256": "e8700f70fd51741cbd0b154b3ea03eac0d0e32e90e591522da3a8f3a62eea269",
+  "size": 47658001,
+  "notes": "Orion Dash 1.6: banner notifikasi tampil aplikasi, pengirim, dan isi pesan, 8 detik."
 }
