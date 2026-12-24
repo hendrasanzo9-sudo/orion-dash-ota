@@ -1,8 +1,8 @@
 {
-  "version": "1.4",
-  "versionCode": 5,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.4/OrionDash-ota-v1.4.apk",
-  "sha256": "0afb8c29c7ca0cdfa04715c374d482b760f37a44c42c3500c619f7f7c907cdb5",
-  "size": 47925927,
-  "notes": "Orion Dash 1.4: sumber Media GoTube, HOLD lewati iklan, kiriman HP utama dibuka di GoTube."
+  "version": "1.5",
+  "versionCode": 6,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.5/OrionDash-ota-v1.5.apk",
+  "sha256": "0f4b329b2b59b71cd3ad825af4df9e6526bd355f8af74f2835e17be246a7e7c3",
+  "size": 47932303,
+  "notes": "Orion Dash 1.5: share GoTube dan YouTube dibuka di GoTube, Maps tetap Maps, link asing ditolak."
 }
