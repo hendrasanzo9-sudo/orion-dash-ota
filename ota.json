@@ -1,8 +1,8 @@
 {
-  "version": "1.6",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.6/OrionDash-ota-v1.6.apk",
-  "sha256": "e8700f70fd51741cbd0b154b3ea03eac0d0e32e90e591522da3a8f3a62eea269",
-  "size": 47658001,
-  "notes": "Orion Dash 1.6 (versionCode 7): banner notifikasi Companion menampilkan aplikasi, pengirim, dan isi pesan (text/bigText) maksimal 3 baris dengan elipsis rapi, durasi tetap 8 detik; isi hanya di memori banner, tidak disimpan di log/file. Companion 1.5 (versionCode 6) meneruskan title/text/bigText lewat OD1|NOTIF. Share GoTube/Maps, Media, ELM, coolant, jam/OBD, ODO/trip, dan tema tidak diubah. Tanda tangan tetap kunci proyek sama dengan 1.1/1.3/1.4/1.5."
+  "version": "1.7",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.7/OrionDash-ota-v1.7.apk",
+  "sha256": "4e41d425c1cbc6c25787e4a5d776e00fd151f9ba93ca1ea30a151a7874061aca",
+  "size": 53530539,
+  "notes": "Orion Dash 1.7: tiga tema Gauges baru Karbon, Sport Merah, Gold Luxury."
 }
