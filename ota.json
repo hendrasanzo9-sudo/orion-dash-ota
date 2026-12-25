@@ -1,8 +1,8 @@
 {
-  "version": "1.10",
-  "versionCode": 11,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.10/OrionDash-ota-v1.10.apk",
-  "sha256": "cf1b1640caa20c7b160af1aad30f1690bbab98dcadf9945d19f8bd9f0f345387",
-  "size": 57878295,
-  "notes": "Orion Dash 1.10 (versionCode 11): perbaikan tema Karbon Biru-Merah. Jam besar + ORION DASH, status OBD, dan GPS dipindah ke pita karbon kosong di atas bingkai bitmap agar tidak menabrak garis. Mode VIDEO menampilkan video di tengah tanpa kartu/kotak hitam; mode DATA memakai panel bitmap Karbon opaque tanpa kotak hitam dan tetap terbaca. TRIP A/BATTERY/ODOMETER dipindah ke pita bawah tanpa kotak hitam. Tema Sport Merah, Gold Luxury, Futuristic Biru, Media, share, notifikasi, ELM, dan ODO tidak diubah."
+  "version": "1.11",
+  "versionCode": 12,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.11/OrionDash-ota-v1.11.apk",
+  "sha256": "2de4dd0392f638fbc432db4d2594c2e0d698bf0a1a67a495912c204e4695db46",
+  "size": 53045568,
+  "notes": "Orion Dash 1.11 (versionCode 12): perbaikan tema Karbon Biru-Merah dan penghapusan tema Sport Merah/Gold Luxury. Blok info tengah Karbon digeser lebih ke bawah dengan font lebih besar dan tanpa tabrakan teks/garis; garis bitmap tengah dibersihkan. Video tengah dihapus dari Karbon (selalu DATA); hanya Futuristic Biru yang memutar video tengah. Teks ORION DASH dihapus pada Karbon; OBD OFFLINE/ONLINE dan GPS dipindah ke bawah jam dalam kotak panjang atas. Pilihan tema kini hanya Futuristic Biru (bawaan) dan Karbon Biru-Merah; preferensi SPORT/GOLD lama jatuh aman ke Futuristic Biru. Media, share, notifikasi, ELM, ODO, dan Futuristic tidak diubah."
 }
