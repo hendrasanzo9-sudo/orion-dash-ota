@@ -1,8 +1,8 @@
 {
-  "version": "1.14",
-  "versionCode": 15,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.14/OrionDash-ota-v1.14.apk",
-  "sha256": "1b794a478e8e5e96b527328c65e7f7d83b77a7f8155b257ef301f0aeedf82a28",
-  "size": 53399620,
-  "notes": "Orion Dash 1.14 (versionCode 15): bug video tengah Futuristic mode VIDEO tidak tampil diperbaiki. Akar masalah: GaugesVideo.setActive kehilangan wantPlay=active saat jeda, sehingga playlist tidak pernah disiapkan/dilanjutkan dan tengah hitam walau daftar ada; DOUBLE VIDEO/DATA kini menjeda dan melanjutkan video dari posisi tersimpan. Video tengah tampil dan berganti urutan playlist normal untuk 9 video bawaan. Video user berformat VP9 di dalam MP4 yang tidak didukung MediaPlayer Mi A1 (MediaExtractor hanya mengenali track audio; videoWidth/Height=0) kini terdeteksi lalu dilewati dengan log jujur tanpa layar hitam 20 detik; file user dan urutan playlist tidak diubah/dihapus. Tema Karbon tetap tanpa video tengah; playlist kosong tetap menampilkan pesan jujur tanpa crash. Tema, tahan data 30 detik, Media, share, notifikasi, ELM, ODO, urutan PID, dan playlist user tidak diubah."
+  "version": "1.15",
+  "versionCode": 16,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.15/OrionDash-ota-v1.15.apk",
+  "sha256": "ca69314cb108931ebc189131af5fdc03ac509d2c8ad2c0a991a7535621c83cc6",
+  "size": 53079508,
+  "notes": "Orion Dash 1.15 (versionCode 16): LONG_HOLD >=2,5 detik di layar Gauges kini memutar lagu berikutnya, sama seperti di Media (TAP dan DOUBLE Gauges tidak berubah; DOUBLE tetap toggle tengah VIDEO/DATA). Animasi sapuan jarum RPM dan speed saat Gauges pertama tampil dikembalikan untuk tema Futuristic Biru dan Karbon: durasi 1800 ms, naik 0 ke maksimum (140 km/h, 10 x1000 RPM) pada 900 ms lalu turun ke 0, dipicu oleh frame Gauges pertama yang benar-benar tampil (layar nyala dan tidak terkunci), dengan jarum penunjuk di ujung sapuan. Sesudah 1800 ms sapuan selesai dan jarum mengikuti data asli ELM; bila data belum ada, tampil '--' tanpa nilai karangan. Tema, video tengah, tahan data 30 detik, Media, share, notifikasi, ELM, ODO, dan playlist user tidak diubah. Unit test 120 lulus."
 }
