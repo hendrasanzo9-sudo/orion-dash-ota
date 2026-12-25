@@ -1,8 +1,8 @@
 {
-  "version": "1.19",
-  "versionCode": 20,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.19/OrionDash-ota-v1.19.apk",
-  "sha256": "450322253d1375af45170f5b78828999867e5f363bc06b54c5dac1c3ebd3e8e1",
-  "size": 53109444,
-  "notes": "Orion Dash 1.19 (versionCode 20): indikator sein kiri/kanan, lampu jauh, dan hazard di Gauges hanya tampil saat sinyal ESP32-C3 aktif dan state segar, tersembunyi tanpa placeholder abu-abu; tidak menabrak jam/OBD/GPS. Firmware C3 membaca GPIO1 (sein kiri), GPIO5 (sein kanan), GPIO10 (lampu jauh) aktif-LOW dari output HY-M154 dengan debounce dan tahan 1500 ms untuk sinyal flasher, hazard = kiri+kanan aktif, dikirim lewat BLE STATE yang sama (flags bit0 kiri, bit1 lampu jauh, bit2 hazard, bit3 kanan) tiap 250 ms; TTP223 GPIO3 dan trigger HY-M154 GPIO4 tetap. Peta GPIO dikunci: GPIO0 ADC bensin (reserved, tampil --), GPIO1 sein kiri, GPIO3 TTP223, GPIO4 trigger, GPIO5 sein kanan, GPIO6 ACC sense, GPIO10 lampu jauh. Tema, video, suara, ELM, tahan data, HOLD lagu, sapuan, splash Yui, Media, share, notifikasi, ODO, dan playlist user tidak diubah. Unit test 149 lulus."
+  "version": "1.20",
+  "versionCode": 21,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.20/OrionDash-ota-v1.20.apk",
+  "sha256": "a3482e69dc7805265483b1108e7429c539888ab366821fa86c431bcaa096ce22",
+  "size": 53122942,
+  "notes": "Orion Dash 1.20 (versionCode 21): kiosk/device-owner Android 10 (lock task allowlist Orion+Maps+GoTube+Spotify+installer+Chrome, fitur lock task hanya tombol daya global, status bar dan keyguard dinonaktifkan, izin lokasi policy-fixed + location_mode=3, Bluetooth dipaksa ON), keluar resmi lewat Setting item 24 KIOSK (CAREGIVER) + PIN caregiver 2580 yang memanggil stop lock task, memulihkan status bar, dan clearDeviceOwnerApp. Shutdown otomatis dari ACC C3 GPIO6: firmware mengirim bit5 ACC_ON dan bit6 ACC_VALID pada flags STATE; aplikasi hanya memicu shutdown bersih (stop media, flush prefs, lepas wake lock, buka power dialog sistem dan klik 'Matikan perangkat' via aksesibilitas Orion) setelah ACC pernah ON lalu OFF terus-menerus 3000 ms; link putus/basi/ACC OFF pertama tidak memicu. Latch/VBAT belum dirakit dan tidak diklaim selesai. Tema, video, suara perintah HOLD 2x, ELM, tahan data 30 dtk, HOLD lagu, sapuan, splash Yui, sein/lampu C3 GPIO terkunci, Media, share, notifikasi, ODO, dan playlist user tidak diubah. Unit test 159 lulus."
 }
