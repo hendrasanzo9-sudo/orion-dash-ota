@@ -1,8 +1,8 @@
 {
-  "version": "1.18",
-  "versionCode": 19,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.18/OrionDash-ota-v1.18.apk",
-  "sha256": "7f87e8449098a1db788dbcf2a9c8bcbcbbb1d9f8cbcaff2bed14d316dafbd3cf",
-  "size": 53457952,
-  "notes": "Orion Dash 1.18 (versionCode 19): splash sapaan Yui 15 detik gaya JDM saat Orion pertama tampil setelah boot/kontak ON (sekali per boot, TAP/HOLD melewati splash, Gauges dan ELM tetap berjalan di belakang) + Setting item 23 VOLUME SAPAAN YUI. Splash visual saja karena aset suara Yui belum ada di proyek; volume tersimpan dan siap dipakai bila aset suara ditambahkan. Boot animation Android diganti animasi ORION DASH beranimasi 12 frame 12 fps (busur speedometer menyapu, tick menyala, loading, pill MENUNGGU ELM berdenyut, VERSI 1.18); splash jujur lama dibackup dulu dan tidak dihapus. Tema, video, suara perintah, ELM cepat 1.17, tahan data 30 detik, HOLD lagu, sapuan, Media, share, notifikasi, ODO, dan playlist user tidak diubah. Unit test 142 lulus."
+  "version": "1.19",
+  "versionCode": 20,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.19/OrionDash-ota-v1.19.apk",
+  "sha256": "450322253d1375af45170f5b78828999867e5f363bc06b54c5dac1c3ebd3e8e1",
+  "size": 53109444,
+  "notes": "Orion Dash 1.19 (versionCode 20): indikator sein kiri/kanan, lampu jauh, dan hazard di Gauges hanya tampil saat sinyal ESP32-C3 aktif dan state segar, tersembunyi tanpa placeholder abu-abu; tidak menabrak jam/OBD/GPS. Firmware C3 membaca GPIO1 (sein kiri), GPIO5 (sein kanan), GPIO10 (lampu jauh) aktif-LOW dari output HY-M154 dengan debounce dan tahan 1500 ms untuk sinyal flasher, hazard = kiri+kanan aktif, dikirim lewat BLE STATE yang sama (flags bit0 kiri, bit1 lampu jauh, bit2 hazard, bit3 kanan) tiap 250 ms; TTP223 GPIO3 dan trigger HY-M154 GPIO4 tetap. Peta GPIO dikunci: GPIO0 ADC bensin (reserved, tampil --), GPIO1 sein kiri, GPIO3 TTP223, GPIO4 trigger, GPIO5 sein kanan, GPIO6 ACC sense, GPIO10 lampu jauh. Tema, video, suara, ELM, tahan data, HOLD lagu, sapuan, splash Yui, Media, share, notifikasi, ODO, dan playlist user tidak diubah. Unit test 149 lulus."
 }
