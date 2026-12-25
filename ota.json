@@ -1,8 +1,8 @@
 {
-  "version": "1.13",
-  "versionCode": 14,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.13/OrionDash-ota-v1.13.apk",
-  "sha256": "0e39d9158a396bbe8e229aa2e349ead07b0e0f02a316d29b253920eee796573b",
-  "size": 53399293,
-  "notes": "Orion Dash 1.13 (versionCode 14): data ELM terakhir ditahan 30 detik sebelum tampil \"--\" di Gauges dan Live Data (sebelumnya 10 detik; nilai tidak lagi langsung dikosongkan saat sinyal putus/error/NO DATA). Bila sinyal kembali dalam 30 detik, angka langsung hidup lagi tanpa pernah strip; lewat 30 detik tanpa data ECU, nilai menjadi \"--\" jujur. Fast-OFF hanya untuk keadaan terkonfirmasi (ELM belum terdaftar/Bluetooth mati/izin ditolak/ganti dongle); putusnya sinyal dan kontak mati belum bisa dibedakan sehingga keduanya ditahan 30 detik. Status OBD tetap jujur. Teks keterangan Live Data menjadi \"Tahan maks 30 dtk\". Tema, video playlist, Media, share, notifikasi, ODO, dan urutan PID tidak diubah."
+  "version": "1.14",
+  "versionCode": 15,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.14/OrionDash-ota-v1.14.apk",
+  "sha256": "1b794a478e8e5e96b527328c65e7f7d83b77a7f8155b257ef301f0aeedf82a28",
+  "size": 53399620,
+  "notes": "Orion Dash 1.14 (versionCode 15): bug video tengah Futuristic mode VIDEO tidak tampil diperbaiki. Akar masalah: GaugesVideo.setActive kehilangan wantPlay=active saat jeda, sehingga playlist tidak pernah disiapkan/dilanjutkan dan tengah hitam walau daftar ada; DOUBLE VIDEO/DATA kini menjeda dan melanjutkan video dari posisi tersimpan. Video tengah tampil dan berganti urutan playlist normal untuk 9 video bawaan. Video user berformat VP9 di dalam MP4 yang tidak didukung MediaPlayer Mi A1 (MediaExtractor hanya mengenali track audio; videoWidth/Height=0) kini terdeteksi lalu dilewati dengan log jujur tanpa layar hitam 20 detik; file user dan urutan playlist tidak diubah/dihapus. Tema Karbon tetap tanpa video tengah; playlist kosong tetap menampilkan pesan jujur tanpa crash. Tema, tahan data 30 detik, Media, share, notifikasi, ELM, ODO, urutan PID, dan playlist user tidak diubah."
 }
