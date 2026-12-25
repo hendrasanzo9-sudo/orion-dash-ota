@@ -1,8 +1,8 @@
 {
-  "version": "1.12",
-  "versionCode": 13,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.12/OrionDash-ota-v1.12.apk",
-  "sha256": "909bd62fca2bc569aff53c42c28ec141614ef9758cdb5eb994b1c677f3c07ed2",
-  "size": 53397864,
-  "notes": "Orion Dash 1.12 (versionCode 13): playlist video tengah Gauges kini dinamis lewat WiFi lokal dari Orion Companion 1.6. Setting 22 PAIRING PLAYLIST WIFI menampilkan kode 6 digit + IP:port (server TCP 45871, wajib token pairing). Companion dapat melihat daftar, menambah video MP4 dari galeri (maks 50 MB), menghapus video (termasuk 9 video bawaan), mengatur urutan naik/turun, dan memulihkan 9 video bawaan. Playlist kosong tampil jujur tanpa crash; mode DATA dan tema Karbon tidak berubah. Media, share GoTube/Maps, notifikasi, ELM, ODO tidak diubah."
+  "version": "1.13",
+  "versionCode": 14,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.13/OrionDash-ota-v1.13.apk",
+  "sha256": "0e39d9158a396bbe8e229aa2e349ead07b0e0f02a316d29b253920eee796573b",
+  "size": 53399293,
+  "notes": "Orion Dash 1.13 (versionCode 14): data ELM terakhir ditahan 30 detik sebelum tampil \"--\" di Gauges dan Live Data (sebelumnya 10 detik; nilai tidak lagi langsung dikosongkan saat sinyal putus/error/NO DATA). Bila sinyal kembali dalam 30 detik, angka langsung hidup lagi tanpa pernah strip; lewat 30 detik tanpa data ECU, nilai menjadi \"--\" jujur. Fast-OFF hanya untuk keadaan terkonfirmasi (ELM belum terdaftar/Bluetooth mati/izin ditolak/ganti dongle); putusnya sinyal dan kontak mati belum bisa dibedakan sehingga keduanya ditahan 30 detik. Status OBD tetap jujur. Teks keterangan Live Data menjadi \"Tahan maks 30 dtk\". Tema, video playlist, Media, share, notifikasi, ODO, dan urutan PID tidak diubah."
 }
