@@ -1,8 +1,8 @@
 {
-  "version": "1.16",
-  "versionCode": 17,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.16/OrionDash-ota-v1.16.apk",
-  "sha256": "96b700bdcdbf2857449bce26ced8951b707edca0bc0020728eb6271ad814b1cf",
-  "size": 53432757,
-  "notes": "Orion Dash 1.16 (versionCode 17): perintah suara bahasa Indonesia memakai pengenalan suara Android. Pemicu TTP223 aman: dua kali HOLD (600-2499 ms) berturut-turut di layar Gauges dalam 5 detik tanpa input lain; TAP, DOUBLE, HOLD tunggal, dan LONG_HOLD lagu tidak berubah. Saat mendengar, layar menampilkan indikator MENDENGARKAN berikut hitung mundur dan berhenti otomatis maksimal 6 detik. Perintah pendek yang dikenali: buka maps, buka gauges, buka media, putar spotify, lagu berikutnya, video berikutnya, mode data, mode video. Perintah tidak dikenal tampil jujur 'PERINTAH TIDAK DIKENALI' tanpa aksi; tidak ada perintah berbahaya lewat suara (tidak hapus DTC, tidak reset trip, tidak OTA). Izin mikrofon diminta sekali dengan penjelasan; gagal atau offline tampil jujur. Tema, video tengah, tahan data 30 detik, HOLD lama lagu, sapuan jarum, Media, share, notifikasi, ELM, ODO, dan playlist user tidak diubah. Unit test 131 lulus."
+  "version": "1.17",
+  "versionCode": 18,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.17/OrionDash-ota-v1.17.apk",
+  "sha256": "4dc5379937e083c884472ae15ffb214e73e36a1f94b3c5cf71a146297a9a34ab",
+  "size": 53436767,
+  "notes": "Orion Dash 1.17 (versionCode 18): ELM nyambung cepat. Protokol ELM terakhir yang berhasil (digit ATDPN 1..9) langsung dipakai saat start (ATSP<digit>), tanpa ATI/ATDP dan tanpa ATDPN bila digit sudah tersimpan; ATSP0 + ATDPN hanya bila digit belum ada. Probe 0100 saat ECU belum menjawab diulang tiap 2 detik (sebelumnya 10 detik), satu perintah per jeda, tanpa ATZ ulang. GATT yang gagal (mis. status 133) keluar lebih awal dari tunggu 10 detik dan retry konek 500 ms; retry setelah tautan putus tetap 2 detik. Gate 0120/0140 diambil sesudah data PID pertama dan diulang tiap 5 detik bila gagal; DTC menyusul sesudah polling PID. ATRV tetap tiap 2 detik dan nilai ECU ditahan 30 detik seperti sebelumnya. Tema, video, suara, HOLD lagu, sapuan, Media, share, notifikasi, ODO, dan playlist user tidak diubah. Unit test 136 lulus."
 }
