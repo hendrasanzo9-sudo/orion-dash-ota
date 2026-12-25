@@ -1,8 +1,8 @@
 {
-  "version": "1.11",
-  "versionCode": 12,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.11/OrionDash-ota-v1.11.apk",
-  "sha256": "2de4dd0392f638fbc432db4d2594c2e0d698bf0a1a67a495912c204e4695db46",
-  "size": 53045568,
-  "notes": "Orion Dash 1.11 (versionCode 12): perbaikan tema Karbon Biru-Merah dan penghapusan tema Sport Merah/Gold Luxury. Blok info tengah Karbon digeser lebih ke bawah dengan font lebih besar dan tanpa tabrakan teks/garis; garis bitmap tengah dibersihkan. Video tengah dihapus dari Karbon (selalu DATA); hanya Futuristic Biru yang memutar video tengah. Teks ORION DASH dihapus pada Karbon; OBD OFFLINE/ONLINE dan GPS dipindah ke bawah jam dalam kotak panjang atas. Pilihan tema kini hanya Futuristic Biru (bawaan) dan Karbon Biru-Merah; preferensi SPORT/GOLD lama jatuh aman ke Futuristic Biru. Media, share, notifikasi, ELM, ODO, dan Futuristic tidak diubah."
+  "version": "1.12",
+  "versionCode": 13,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.12/OrionDash-ota-v1.12.apk",
+  "sha256": "909bd62fca2bc569aff53c42c28ec141614ef9758cdb5eb994b1c677f3c07ed2",
+  "size": 53397864,
+  "notes": "Orion Dash 1.12 (versionCode 13): playlist video tengah Gauges kini dinamis lewat WiFi lokal dari Orion Companion 1.6. Setting 22 PAIRING PLAYLIST WIFI menampilkan kode 6 digit + IP:port (server TCP 45871, wajib token pairing). Companion dapat melihat daftar, menambah video MP4 dari galeri (maks 50 MB), menghapus video (termasuk 9 video bawaan), mengatur urutan naik/turun, dan memulihkan 9 video bawaan. Playlist kosong tampil jujur tanpa crash; mode DATA dan tema Karbon tidak berubah. Media, share GoTube/Maps, notifikasi, ELM, ODO tidak diubah."
 }
