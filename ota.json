@@ -1,8 +1,8 @@
 {
-  "version": "1.21",
-  "versionCode": 22,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.21/OrionDash-ota-v1.21.apk",
-  "sha256": "32f12af2105afa98216df40d881406417efe5f2708589618ce102c2bdcb26196",
-  "size": 53122946,
-  "notes": "Orion Dash 1.21 (versionCode 22): PIN caregiver kiosk diganti karena PIN lama terlanjur tertulis di notes publik rilis sebelumnya; notes rilis ini bersih tanpa PIN. Kiosk/device-owner, shutdown otomatis ACC C3, dan semua fitur lain sama seperti 1.20 (tema, video, suara perintah HOLD 2x, ELM, tahan data 30 dtk, splash Yui, sein/lampu C3, Media, share, notifikasi, ODO, playlist tidak diubah). Unit test 159 lulus."
+  "version": "1.22",
+  "versionCode": 23,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.22/OrionDash-ota-v1.22.apk",
+  "sha256": "4856d222559786e729d391593142a5636527fcba2814d1c5925d1aad84965fe1",
+  "size": 53545666,
+  "notes": "Orion Dash 1.22 (versionCode 23): splash sapaan Yui 15 detik kini berbunyi memakai aset suara resmi (Ogg Vorbis 64 kbps, 22.050 Hz mono, 15 dtk) yang sudah benar; volume mengikuti Setting item 23; TAP/HOLD melewati splash dan menghentikan suara. Fitur lain tidak diubah (tema, video tengah, perintah suara HOLD 2x, ELM + tahan data 30 dtk, sein/lampu C3, kiosk, shutdown ACC, Media, share, notifikasi, ODO, playlist). Unit test 159 lulus."
 }
