@@ -1,8 +1,8 @@
 {
-  "version": "1.20",
-  "versionCode": 21,
-  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.20/OrionDash-ota-v1.20.apk",
-  "sha256": "a3482e69dc7805265483b1108e7429c539888ab366821fa86c431bcaa096ce22",
-  "size": 53122942,
-  "notes": "Orion Dash 1.20 (versionCode 21): kiosk/device-owner Android 10 (lock task allowlist Orion+Maps+GoTube+Spotify+installer+Chrome, fitur lock task hanya tombol daya global, status bar dan keyguard dinonaktifkan, izin lokasi policy-fixed + location_mode=3, Bluetooth dipaksa ON), keluar resmi lewat Setting item 24 KIOSK (CAREGIVER) + PIN caregiver 2580 yang memanggil stop lock task, memulihkan status bar, dan clearDeviceOwnerApp. Shutdown otomatis dari ACC C3 GPIO6: firmware mengirim bit5 ACC_ON dan bit6 ACC_VALID pada flags STATE; aplikasi hanya memicu shutdown bersih (stop media, flush prefs, lepas wake lock, buka power dialog sistem dan klik 'Matikan perangkat' via aksesibilitas Orion) setelah ACC pernah ON lalu OFF terus-menerus 3000 ms; link putus/basi/ACC OFF pertama tidak memicu. Latch/VBAT belum dirakit dan tidak diklaim selesai. Tema, video, suara perintah HOLD 2x, ELM, tahan data 30 dtk, HOLD lagu, sapuan, splash Yui, sein/lampu C3 GPIO terkunci, Media, share, notifikasi, ODO, dan playlist user tidak diubah. Unit test 159 lulus."
+  "version": "1.21",
+  "versionCode": 22,
+  "apkUrl": "https://github.com/hendrasanzo9-sudo/orion-dash-ota/releases/download/v1.21/OrionDash-ota-v1.21.apk",
+  "sha256": "32f12af2105afa98216df40d881406417efe5f2708589618ce102c2bdcb26196",
+  "size": 53122946,
+  "notes": "Orion Dash 1.21 (versionCode 22): PIN caregiver kiosk diganti karena PIN lama terlanjur tertulis di notes publik rilis sebelumnya; notes rilis ini bersih tanpa PIN. Kiosk/device-owner, shutdown otomatis ACC C3, dan semua fitur lain sama seperti 1.20 (tema, video, suara perintah HOLD 2x, ELM, tahan data 30 dtk, splash Yui, sein/lampu C3, Media, share, notifikasi, ODO, playlist tidak diubah). Unit test 159 lulus."
 }
